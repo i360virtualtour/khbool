@@ -1,0 +1,87 @@
+#: locale=en
+
+## Tour
+
+### Description
+tour.description = Four Terrace Duplex of 4 Bedroom each at African University of Science and Technology, Abuja  
+
+### Title
+tour.name = KHABOOL ASSOCIATES - AUST ABUJA
+
+## Skin
+
+### Multiline Text
+HTMLText_2D3A91A2_0E20_3534_4178_AF4EEFB87A43.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:53px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:53px;"><B>TITLE</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:33px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#3399ff;font-size:33px;"><B><I>Subtitle</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:14px;font-family:Tahoma, Geneva, sans-serif;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. </SPAN></SPAN></DIV></div>
+HTMLText_2D3A91A2_0E20_3534_4178_AF4EEFB87A43_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:26.499999999999996px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:26.5px;"><B>TITLE</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:16.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#3399ff;font-size:16.5px;"><B><I>Subtitle</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:7px;font-family:Tahoma, Geneva, sans-serif;">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate eleifend tellus. </SPAN></SPAN></DIV></div>
+HTMLText_A58E2C73_8159_FDE3_41DA_8CDEE5165112.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:32px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:32px;"><B>Who We Are</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:33px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#3399ff;font-size:33px;"><B><I>Space That Forge Connections</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:14px;font-family:Tahoma, Geneva, sans-serif;">AFP is a leading creator of bespoke furniture in Nigeria. But our true craft goes beyond furniture: we create commercial, residential, and hospitality spaces that spark connections - between people, with our surroundings, with materials and to creativity itself. We craft environments that inspire, comfort and bring people closer together. For all the moments of everyday life</SPAN></SPAN></DIV></div>
+HTMLText_B14EF8E7_8128_06E3_41C4_53656681A1F1.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#0099ff;font-size:30px;">We build projects that last</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:33px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:33px;"><B><I>Lounge</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:14px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#666666;font-size:14px;font-family:Tahoma, Geneva, sans-serif;">Discover AFP’s portfolio of bespoke furniture projects. From concept to completion, each piece is a testament to craftsmanship, design, and attention to detail.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:14px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:25px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#0099ff;font-size:25px;font-family:Tahoma, Geneva, sans-serif;"><B>N 2,000,000</B></SPAN></SPAN></DIV></div>
+
+### Label
+Label_1E9CE9BC_0A63_D50D_41A5_073CA9F5F5B9.text = Hmm. We’re having trouble finding that site.
+
+### Tab Panel
+TabPanelPage_9AAC4D96_8128_1F22_41E0_1CF4E4705E85.label = Tab text 3 
+TabPanelPage_9AED7D8F_8128_1F22_4183_CF403EF77FA0.label = Tab text 2
+TabPanelPage_9AED8D8F_8128_1F22_41DE_17A7A1DBB9E4.label = About Us
+
+### Tooltip
+Container_AF75ED8F_BD1B_3E1E_41E2_822E9EA658FC.toolTip = info
+Container_AF75ED8F_BD1B_3E1E_41E2_822E9EA658FC_mobile.toolTip = info
+IconButton_11799103_1C9E_A909_418E_09A8EA6A7B64.toolTip = Up
+IconButton_11F8C692_1C82_6B0B_41B2_28931AB2B43D.toolTip = Previous Scene
+IconButton_124E5997_1C81_F908_41A5_4F230AEBB3C6.toolTip = VR
+IconButton_128B7B91_1C86_7909_41B8_9320D8E0D421.toolTip = Next Scene 
+IconButton_128BCB90_1C86_7907_41B3_46B5B135C181.toolTip = Hide Controls
+IconButton_12B3BCE7_1C81_BF08_41BC_218123CBBD44.toolTip = Left
+IconButton_12D5DAF7_1C9E_BB08_416D_19DFFACBC396.toolTip = Right
+IconButton_12FEFBA0_1C9E_9908_41B1_DC24C660435A.toolTip = Zoom In
+IconButton_138A1D06_1C9E_7908_41BC_00628ACDA5FF.toolTip = Down
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4.toolTip = Fullscreen
+IconButton_138AC8EB_1C81_A718_41B9_C0E861AF42F4_mobile.toolTip = Fullscreen
+IconButton_138E31DC_1C9E_A93F_4194_059FF78E4793.toolTip = Zoom Out
+IconButton_39600902_19EF_AA15_41B2_AE0E8C6C68A1.toolTip = Show/Hide Labels
+
+## Media
+
+### Title
+panorama_128586EE_0321_8B3A_4178_F5B5E44F4F56.label = Masters Bedroom
+panorama_12A93955_0322_F969_4122_120F95727928.label = Balcony (2nd Floor)
+panorama_1313D3CC_0323_897F_417B_6B52E87F9D51.label =  Balcony (1st Floor)
+panorama_858821BB_95EF_35CC_41D0_3B78708F2D04.label = Entrance 
+panorama_887581C0_994D_09D1_41C2_196818F3E2CA.label = Room 1
+panorama_88D1712D_98C5_0653_41D6_74ADE8151FA7.label = Front 
+panorama_88D873AA_994D_0A51_41D5_BC30CAD3DBED.label = Room 1 Wardrobe
+panorama_88FB928A_995F_0A50_41AD_C92BF2D1DF95.label = Landing (2nd Floor)
+panorama_8927685F_9945_06EF_41C7_0A19BFFBA3C2.label = Family Lounge (1st Floor)
+panorama_89D7D560_9943_0ED1_41AE_7810A72A68B2.label = Hallway (1st Floor)
+panorama_8A5A3737_9943_0ABF_419E_85AAABBBE2EA.label = Room 2 Bathroom
+panorama_8B1564B3_9943_0FB7_41C3_CC39DD27CA5D.label = Room 1 Bathroom 
+panorama_8B53092D_9943_0653_41E1_523A04664E51.label = Hallway (2nd Floor)
+panorama_8B691157_9943_06FF_41E2_966739C49956.label = Master's Bathroom
+panorama_8B6F8083_997F_0657_41B8_4C3F2C5AC754.label = Madams Bedroom
+panorama_8B7BBBF4_997E_F9B1_41CD_C1DBFD081C3B.label = Madams Bathroom
+panorama_8BBE6C23_9947_3E50_41D8_D8B6D65BFFD1.label = Room 2 (1st Floor)
+panorama_8BF24AFC_995D_1BB1_41D1_42A7CF5FAEC5.label = Room 2 Corridor 
+panorama_96D5F108_98C3_0651_41DB_952F35A0657D.label = Front View
+panorama_9768CB6A_98C6_FAD1_41BF_77293F1112A0.label = Dining Area
+panorama_9777B4EE_98C7_0FD1_41DD_8A9E039A35DB.label = Lounge
+panorama_97A6C460_98C5_0ED1_41BD_F00777980E10.label = Visitor's Restroom 
+panorama_97A6D61A_98C3_0A71_41E3_09B1098817A4.label = Store
+panorama_97B02B6C_98C5_1AD1_41DB_D890B326B354.label = Hallway (Ground Floor)
+panorama_97C01B41_98C5_1AD3_418C_4983C3C26047.label = Kitchen
+panorama_9A88FC73_95D9_335C_41E0_2FED558A3603.label = Landing (1st Floor)
+panorama_9AB82B4F_95E9_D544_41DB_674562DF8AA6.label = Madams Bedroom (Wardrob)
+panorama_9AB9DCF7_95E9_5345_41DC_47BA1D500E1A.label = Back View
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_85A237EB_9669_AC1D_41D7_A2D8D1139D5E.toolTip = Exit
+HotspotPanoramaOverlayArea_B1A8DB2A_A742_B030_41C1_0A952C8AF091.toolTip = Landing (1st Floor)
+
+## Action
+
+### URL
+LinkBehaviour_2728568D_1856_A62F_416D_AFC162D98F8A.source = https://maps.app.goo.gl/EHe2yN4PQCnbUCVA8
+LinkBehaviour_2FFC677E_15E4_8B0A_41A9_9461A7966459.source = https://www.google.com/maps/place/African+University+of+Science+and+Technology/@9.0040634,7.416986,128m/data=!3m1!1e3!4m6!3m5!1s0x104e733ec975c7a5:0x2d2d373a8f08b1f7!8m2!3d9.000923!4d7.4220002!16s%2Fm%2F0275wzx?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D
+LinkBehaviour_3491355F_1851_DA2B_41BA_0F1FA7F8FAF2.source = https://i360limited.com/
